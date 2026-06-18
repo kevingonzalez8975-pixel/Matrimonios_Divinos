@@ -1,0 +1,1974 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matrimonios Divinos — Psicología de Pareja Cristiana</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%237B2FBE'/%3E%3Cstop offset='100%25' stop-color='%23C2185B'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23F48FB1'/%3E%3Cstop offset='100%25' stop-color='%23E91E8C'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='29' cy='50' r='14' stroke='url(%23a)' stroke-width='3.5' fill='none'/%3E%3Ccircle cx='51' cy='50' r='14' stroke='url(%23b)' stroke-width='3.5' fill='none'/%3E%3Crect x='37.5' y='5' width='5' height='20' rx='2.5' fill='url(%23a)'/%3E%3Crect x='29' y='11' width='22' height='5' rx='2.5' fill='url(%23a)'/%3E%3Cpath d='M40 28 C35 22 26 24 25 28.5 C24 32 28 34 33 31.5 L40 28Z' fill='url(%23b)'/%3E%3Cpath d='M40 28 C45 22 54 24 55 28.5 C56 32 52 34 47 31.5 L40 28Z' fill='url(%23a)'/%3E%3Cellipse cx='40' cy='31' rx='4.5' ry='3.2' fill='url(%23b)'/%3E%3Cpath d='M36.5 33.5 L40 39 L43.5 33.5' fill='url(%23a)'/%3E%3Cpath d='M40 60 C40 60 33 54.5 33 50.5 C33 47.8 34.8 46 37 46 C38.4 46 39.5 46.8 40 47.6 C40.5 46.8 41.6 46 43 46 C45.2 46 47 47.8 47 50.5 C47 54.5 40 60 40 60Z' fill='url(%23b)'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================
+   RESET & VARIABLES
+   ============================ */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+:root {
+  --galaxy-deep:   #0B0015;
+  --galaxy-mid:    #130828;
+  --galaxy-purple: #2D1B69;
+  --violet:        #7B2FBE;
+  --rose:          #C2185B;
+  --rose-soft:     #E91E8C;
+  --pink-nebula:   #F48FB1;
+  --white-star:    #F3EEFF;
+  --cream:         #FAF5FF;
+  --gold-light:    #FFD6F5;
+  --text-muted:    rgba(243,238,255,0.6);
+  --border-glow:   rgba(194,24,91,0.25);
+  --border-violet: rgba(123,47,190,0.3);
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--galaxy-deep);
+  color: var(--white-star);
+  overflow-x: hidden;
+}
+
+/* ============================
+   NEBULA CANVAS
+   ============================ */
+#nebula-canvas {
+  position: fixed; inset: 0; z-index: 0;
+  pointer-events: none;
+}
+
+/* ============================
+   AUDIO PLAYER
+   ============================ */
+/* Audio player oculto — la música suena automáticamente */
+
+/* ============================
+   FLOATING SOCIAL BUTTONS
+   ============================ */
+#float-social {
+  position:fixed; bottom:5rem; right:1.5rem; z-index:500;
+  display:flex; flex-direction:column; gap:.7rem;
+}
+.float-btn {
+  width:50px; height:50px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  text-decoration:none; transition:transform .3s, box-shadow .3s;
+  box-shadow:0 4px 16px rgba(0,0,0,.4);
+}
+.float-btn:hover { transform:scale(1.12) translateY(-2px); }
+.float-wa {
+  background:linear-gradient(135deg,#25D366,#128C7E);
+  box-shadow:0 4px 16px rgba(37,211,102,.35);
+}
+.float-ig {
+  background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
+  box-shadow:0 4px 16px rgba(220,39,67,.35);
+}
+.float-btn svg { width:24px; height:24px; fill:#fff; }
+
+/* ============================
+   NAVBAR
+   ============================ */
+nav {
+  position: fixed; top:0; left:0; right:0; z-index:200;
+  display: flex; align-items:center; justify-content:space-between;
+  padding: 1rem 2.5rem;
+  background: rgba(11,0,21,0.7);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-violet);
+}
+.nav-logo {
+  display: flex; align-items: center; gap: .65rem;
+  text-decoration: none;
+}
+.nav-logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem; letter-spacing: 0.04em;
+  color: var(--white-star); line-height:1.1;
+}
+.nav-logo-text span { color: var(--pink-nebula); font-style: italic; }
+.nav-logo svg { flex-shrink:0; filter: drop-shadow(0 0 6px rgba(194,24,91,.4)); }
+.nav-links {
+  display: flex; gap: 2rem; list-style: none;
+}
+.nav-links a {
+  font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--text-muted); text-decoration: none;
+  transition: color .3s;
+}
+.nav-links a:hover { color: var(--pink-nebula); }
+.nav-cta {
+  background: linear-gradient(135deg, var(--violet), var(--rose));
+  color: #fff; padding: .6rem 1.4rem; border-radius: 2rem;
+  font-size: .75rem; font-weight:500; letter-spacing:.1em;
+  text-transform: uppercase; text-decoration:none;
+  transition: opacity .3s, transform .2s;
+  box-shadow: 0 4px 20px rgba(194,24,91,.35);
+}
+.nav-cta:hover { opacity:.9; transform:scale(1.04); }
+.hamburger {
+  display:none; flex-direction:column; gap:5px; cursor:pointer;
+  background:none; border:none; padding:4px;
+}
+.hamburger span {
+  display:block; width:24px; height:2px;
+  background: var(--pink-nebula); border-radius:2px;
+  transition: all .3s;
+}
+.mobile-menu {
+  display:none; position:fixed; top:0; left:0; right:0; bottom:0;
+  background: rgba(11,0,21,.97); z-index:300;
+  flex-direction:column; align-items:center; justify-content:center; gap:2rem;
+}
+.mobile-menu.open { display:flex; }
+.mobile-menu a {
+  font-family:'Playfair Display',serif; font-size:1.8rem;
+  color:var(--white-star); text-decoration:none;
+  transition: color .3s;
+}
+.mobile-menu a:hover { color:var(--pink-nebula); }
+.mobile-close {
+  position:absolute; top:1.5rem; right:1.5rem;
+  background:none; border:none; color:var(--text-muted);
+  font-size:1.5rem; cursor:pointer;
+}
+
+/* ============================
+   SECTIONS SHARED
+   ============================ */
+section { position:relative; z-index:1; }
+.s-label {
+  text-align:center; font-size:.68rem; letter-spacing:.3em;
+  text-transform:uppercase; color:var(--rose-soft); margin-bottom:.8rem;
+}
+.s-title {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2rem,5vw,3.4rem); text-align:center;
+  color:var(--white-star); line-height:1.2; margin-bottom:1rem;
+}
+.s-title em { color:var(--pink-nebula); font-style:italic; }
+.s-intro {
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.1rem; color:var(--text-muted);
+  text-align:center; max-width:520px;
+  margin:0 auto 4rem; line-height:1.9;
+}
+.divider {
+  width:60px; height:2px; margin:1rem auto 2rem;
+  background: linear-gradient(90deg, var(--violet), var(--rose));
+  border-radius:2px;
+}
+
+/* reveal */
+.reveal { opacity:0; transform:translateY(28px); transition:opacity .8s, transform .8s; }
+.reveal.vis { opacity:1; transform:translateY(0); }
+
+/* ============================
+   HERO
+   ============================ */
+#hero {
+  min-height:100vh; display:flex; align-items:center; justify-content:center;
+  padding: 7rem 1.5rem 4rem; overflow:hidden;
+}
+.hero-inner { text-align:center; max-width:800px; position:relative; z-index:2; }
+.hero-eyebrow {
+  font-size:.68rem; letter-spacing:.35em; text-transform:uppercase;
+  color:var(--rose-soft); margin-bottom:1.5rem;
+  display:flex; align-items:center; justify-content:center; gap:.8rem;
+}
+.hero-eyebrow::before, .hero-eyebrow::after {
+  content:''; width:2.5rem; height:1px;
+  background:linear-gradient(90deg, transparent, var(--rose-soft));
+}
+.hero-eyebrow::after { background:linear-gradient(90deg, var(--rose-soft), transparent); }
+.hero-h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(3.2rem,9vw,7.5rem); line-height:.95;
+  color:var(--white-star); margin-bottom:.4rem;
+  text-shadow:0 0 80px rgba(194,24,91,.35);
+}
+.hero-h1 em {
+  display:block; font-style:italic;
+  background: linear-gradient(135deg, var(--pink-nebula), var(--rose-soft), #b388ff);
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.hero-sub {
+  font-family:'Cormorant Garamond',serif; font-size:clamp(1rem,2.5vw,1.35rem);
+  color:var(--text-muted); line-height:1.75; margin:1.5rem auto 2rem;
+  max-width:520px;
+}
+.hero-verse {
+  font-family:'Cormorant Garamond',serif; font-style:italic;
+  font-size:.9rem; color:rgba(244,143,177,.7);
+  margin-bottom:2.5rem; letter-spacing:.04em;
+}
+.hero-btns { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+.btn-main {
+  background:linear-gradient(135deg, var(--violet), var(--rose));
+  color:#fff; padding:.9rem 2.2rem; border-radius:2rem;
+  font-size:.82rem; font-weight:500; letter-spacing:.12em; text-transform:uppercase;
+  text-decoration:none; transition:transform .3s, box-shadow .3s;
+  box-shadow:0 4px 24px rgba(194,24,91,.35);
+}
+.btn-main:hover { transform:translateY(-3px); box-shadow:0 10px 36px rgba(194,24,91,.5); }
+.btn-outline {
+  border:1px solid var(--border-violet); color:var(--white-star);
+  padding:.9rem 2.2rem; border-radius:2rem;
+  font-size:.82rem; letter-spacing:.12em; text-transform:uppercase;
+  text-decoration:none; transition:border-color .3s, background .3s;
+}
+.btn-outline:hover { border-color:var(--pink-nebula); background:rgba(244,143,177,.08); }
+.hero-img-wrap {
+  position:relative; margin-top:3.5rem;
+  border-radius:1.5rem; overflow:hidden;
+  border:1px solid var(--border-glow);
+  box-shadow:0 0 60px rgba(123,47,190,.25), 0 0 120px rgba(194,24,91,.12);
+  max-height:420px;
+}
+.hero-img-wrap img {
+  width:100%; height:420px; object-fit:cover; display:block;
+  filter:brightness(.85) saturate(1.1);
+}
+.hero-img-placeholder {
+  width:100%; height:420px;
+  background:linear-gradient(135deg, #1a0535 0%, #2d1b69 40%, #4a0e2d 100%);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Cormorant Garamond',serif; font-style:italic;
+  color:rgba(244,143,177,.4); font-size:1.1rem; letter-spacing:.1em;
+}
+.hero-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to top, rgba(11,0,21,.7) 0%, transparent 50%);
+}
+.scroll-hint {
+  position:absolute; bottom:2rem; left:50%; transform:translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:.4rem;
+  font-size:.62rem; letter-spacing:.25em; text-transform:uppercase;
+  color:rgba(244,143,177,.4); animation:bobble 2s ease-in-out infinite;
+}
+@keyframes bobble {
+  0%,100%{ transform:translateX(-50%) translateY(0); }
+  50%{ transform:translateX(-50%) translateY(7px); }
+}
+.scroll-hint::after {
+  content:''; width:1px; height:2.2rem;
+  background:linear-gradient(to bottom, var(--rose), transparent);
+}
+
+/* ============================
+   PILLARS
+   ============================ */
+#pilares { padding:7rem 1.5rem; }
+.pillars-grid {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:1.5rem; max-width:1080px; margin:0 auto;
+}
+.pillar {
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-violet);
+  border-radius:1.3rem; padding:2.2rem 1.8rem;
+  position:relative; overflow:hidden;
+  transition:transform .4s, border-color .4s, box-shadow .4s;
+}
+.pillar::before {
+  content:''; position:absolute; inset:0;
+  background:radial-gradient(circle at 50% 0%, rgba(194,24,91,.12), transparent 65%);
+  opacity:0; transition:opacity .4s;
+}
+.pillar:hover { transform:translateY(-6px); border-color:rgba(244,143,177,.4); box-shadow:0 20px 50px rgba(123,47,190,.25); }
+.pillar:hover::before { opacity:1; }
+.pillar-icon-wrap {
+  width:48px; height:48px; border-radius:50%;
+  background:linear-gradient(135deg, var(--violet), var(--rose));
+  display:flex; align-items:center; justify-content:center;
+  margin-bottom:1.2rem;
+  box-shadow:0 0 20px rgba(194,24,91,.3);
+}
+.pillar-icon-wrap svg { width:22px; height:22px; fill:none; stroke:#fff; stroke-width:1.5; }
+.pillar-name {
+  font-family:'Playfair Display',serif; font-size:1.3rem;
+  color:var(--pink-nebula); margin-bottom:.7rem;
+}
+.pillar-desc {
+  font-family:'Cormorant Garamond',serif; font-size:1rem;
+  color:var(--text-muted); line-height:1.8;
+}
+
+/* ============================
+   SERVICES
+   ============================ */
+#servicios { padding:7rem 1.5rem; }
+.svc-layout {
+  max-width:1080px; margin:0 auto;
+  display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:start;
+}
+.svc-quote {
+  font-family:'Playfair Display',serif; font-style:italic;
+  font-size:clamp(1.2rem,2.5vw,1.7rem); color:var(--pink-nebula);
+  line-height:1.5; margin:2.5rem 0 .5rem;
+}
+.svc-quote-ref {
+  font-size:.72rem; letter-spacing:.2em; text-transform:uppercase;
+  color:rgba(244,143,177,.5);
+}
+.svc-list { list-style:none; margin-top:2.5rem; }
+.svc-item {
+  display:flex; gap:1rem; padding:1.3rem 0;
+  border-bottom:1px solid rgba(123,47,190,.15);
+}
+.svc-item:last-child { border-bottom:none; }
+.svc-dot {
+  width:8px; height:8px; border-radius:50%;
+  background:linear-gradient(135deg, var(--violet), var(--rose));
+  flex-shrink:0; margin-top:.45rem;
+  box-shadow:0 0 8px rgba(194,24,91,.5);
+}
+.svc-name {
+  font-family:'Cormorant Garamond',serif; font-size:1.1rem;
+  color:var(--white-star); margin-bottom:.3rem;
+}
+.svc-detail { font-size:.82rem; color:var(--text-muted); line-height:1.6; }
+.svc-visual {
+  position:sticky; top:7rem;
+  border-radius:1.5rem; overflow:hidden;
+  border:1px solid var(--border-glow);
+  box-shadow:0 0 60px rgba(123,47,190,.2);
+}
+.svc-img { width:100%; height:480px; object-fit:cover; display:block; }
+.svc-img-placeholder {
+  width:100%; height:480px;
+  background:linear-gradient(160deg, #1a0535, #2d1b69, #4a0e2d);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Cormorant Garamond',serif; font-style:italic;
+  color:rgba(244,143,177,.35); font-size:1rem; letter-spacing:.1em;
+}
+.svc-visual-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to top, rgba(11,0,21,.6) 0%, transparent 60%);
+}
+
+/* ============================
+   THERAPISTS
+   ============================ */
+#equipo { padding:7rem 1.5rem; }
+.team-grid {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:2rem; max-width:800px; margin:0 auto;
+}
+.team-card {
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-violet);
+  border-radius:1.5rem; overflow:hidden;
+  transition:transform .4s, box-shadow .4s;
+}
+.team-card:hover { transform:translateY(-6px); box-shadow:0 20px 50px rgba(123,47,190,.25); }
+.team-photo { position:relative; }
+.team-img { width:100%; height:300px; object-fit:cover; display:block; }
+.team-img-placeholder {
+  width:100%; height:300px;
+  background:linear-gradient(160deg, #1a0535, #4a0e2d);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Cormorant Garamond',serif; font-style:italic;
+  color:rgba(244,143,177,.35); font-size:.9rem;
+}
+.team-photo-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to top, rgba(11,0,21,.8) 0%, transparent 50%);
+}
+.team-info { padding:1.5rem 1.8rem 2rem; }
+.team-name {
+  font-family:'Playfair Display',serif; font-size:1.25rem;
+  color:var(--white-star); margin-bottom:.3rem;
+}
+.team-role {
+  font-size:.75rem; letter-spacing:.15em; text-transform:uppercase;
+  color:var(--rose-soft); margin-bottom:.8rem;
+}
+.team-bio { font-size:.88rem; color:var(--text-muted); line-height:1.7; }
+
+/* ============================
+   AGENDAR CITA
+   ============================ */
+#agendar { padding:7rem 1.5rem; }
+.booking-wrap {
+  max-width:900px; margin:0 auto;
+  display:grid; grid-template-columns:1fr 1fr; gap:3rem;
+  align-items:start;
+}
+.booking-form-card {
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-violet);
+  border-radius:1.5rem; padding:2.2rem;
+}
+.booking-form-card h3 {
+  font-family:'Playfair Display',serif; font-size:1.3rem;
+  color:var(--pink-nebula); margin-bottom:1.5rem;
+}
+.booking-select-psico {
+  display:grid; grid-template-columns:1fr 1fr; gap:.8rem; margin-bottom:1.5rem;
+}
+.psico-option {
+  border:1px solid var(--border-violet);
+  border-radius:.8rem; padding:1rem;
+  cursor:pointer; text-align:center;
+  transition:border-color .3s, background .3s;
+}
+.psico-option.selected {
+  border-color:var(--rose-soft);
+  background:rgba(233,30,140,.08);
+}
+.psico-option img {
+  width:56px; height:56px; border-radius:50%; object-fit:cover;
+  margin-bottom:.5rem; border:2px solid var(--border-violet);
+}
+.psico-option-placeholder {
+  width:56px; height:56px; border-radius:50%;
+  background:linear-gradient(135deg,var(--violet),var(--rose));
+  margin:0 auto .5rem;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.4rem; color:#fff;
+}
+.psico-option-name { font-size:.8rem; color:var(--white-star); font-weight:500; }
+.psico-option-role { font-size:.68rem; color:var(--text-muted); }
+.calendar-grid {
+  display:grid; grid-template-columns:repeat(7,1fr); gap:4px; margin-bottom:1rem;
+}
+.cal-header {
+  display:flex; align-items:center; justify-content:space-between;
+  margin-bottom:.8rem;
+}
+.cal-header span {
+  font-family:'Playfair Display',serif; font-size:1rem; color:var(--white-star);
+}
+.cal-nav {
+  background:none; border:1px solid var(--border-violet);
+  color:var(--text-muted); width:28px; height:28px;
+  border-radius:50%; cursor:pointer; font-size:.9rem;
+  display:flex; align-items:center; justify-content:center;
+  transition:border-color .3s, color .3s;
+}
+.cal-nav:hover { border-color:var(--pink-nebula); color:var(--white-star); }
+.cal-day-name {
+  text-align:center; font-size:.6rem; letter-spacing:.1em;
+  color:var(--text-muted); padding:.3rem 0;
+  text-transform:uppercase;
+}
+.cal-day {
+  text-align:center; padding:.45rem .2rem;
+  font-size:.8rem; border-radius:.4rem; cursor:pointer;
+  color:var(--text-muted);
+  transition:background .2s, color .2s;
+}
+.cal-day:not(.empty):not(.past):hover { background:rgba(123,47,190,.2); color:var(--white-star); }
+.cal-day.today { border:1px solid var(--rose-soft); color:var(--rose-soft); }
+.cal-day.selected { background:linear-gradient(135deg,var(--violet),var(--rose)); color:#fff; }
+.cal-day.past { opacity:.3; cursor:default; }
+.cal-day.empty { cursor:default; }
+.time-slots {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:.5rem; margin-top:1rem;
+}
+.time-slot {
+  border:1px solid var(--border-violet); border-radius:.5rem;
+  padding:.45rem .3rem; text-align:center; font-size:.75rem;
+  color:var(--text-muted); cursor:pointer;
+  transition:border-color .3s, color .3s, background .3s;
+}
+.time-slot:hover { border-color:var(--pink-nebula); color:var(--white-star); }
+.time-slot.selected { background:linear-gradient(135deg,var(--violet),var(--rose)); border-color:transparent; color:#fff; }
+.time-slot.taken { opacity:.3; cursor:not-allowed; text-decoration:line-through; }
+.booking-summary {
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-violet);
+  border-radius:1.5rem; padding:2.2rem;
+  position:sticky; top:7rem;
+}
+.booking-summary h3 {
+  font-family:'Playfair Display',serif; font-size:1.1rem;
+  color:var(--white-star); margin-bottom:1.5rem;
+}
+.summary-row {
+  display:flex; gap:.8rem; align-items:flex-start;
+  padding:.7rem 0; border-bottom:1px solid rgba(123,47,190,.12);
+  font-size:.85rem; color:var(--text-muted);
+}
+.summary-row:last-of-type { border-bottom:none; }
+.summary-icon { color:var(--rose-soft); font-size:1rem; flex-shrink:0; }
+.summary-val { color:var(--white-star); font-size:.85rem; }
+.btn-book {
+  width:100%; background:linear-gradient(135deg,var(--violet),var(--rose));
+  color:#fff; border:none; border-radius:2rem;
+  padding:.9rem; font-size:.82rem; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase;
+  cursor:pointer; margin-top:1.5rem;
+  transition:opacity .3s, transform .2s;
+  box-shadow:0 4px 24px rgba(194,24,91,.35);
+}
+.btn-book:hover { opacity:.9; transform:translateY(-2px); }
+.booking-confirm-toast {
+  display:none; position:fixed; top:6rem; right:1.5rem; z-index:800;
+  background:linear-gradient(135deg,#1e0840,#2d0a1a);
+  border:1px solid var(--rose-soft); border-radius:1rem;
+  padding:1.2rem 1.8rem; max-width:300px;
+  box-shadow:0 8px 30px rgba(194,24,91,.4);
+  animation:slideIn .4s ease;
+}
+@keyframes slideIn { from{transform:translateX(100%);opacity:0;} to{transform:translateX(0);opacity:1;} }
+.booking-confirm-toast.show { display:block; }
+.booking-confirm-toast h4 {
+  font-family:'Playfair Display',serif; color:var(--pink-nebula);
+  margin-bottom:.5rem; font-size:1rem;
+}
+.booking-confirm-toast p { font-size:.82rem; color:var(--text-muted); line-height:1.6; }
+
+/* ============================
+   BUZÓN PRIVADO
+   ============================ */
+#buzon { padding:7rem 1.5rem; }
+.buzon-wrap { max-width:680px; margin:0 auto; }
+.buzon-card {
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-violet);
+  border-radius:1.5rem; padding:2.5rem;
+}
+.buzon-card h3 {
+  font-family:'Playfair Display',serif; font-size:1.3rem;
+  color:var(--pink-nebula); margin-bottom:.5rem;
+}
+.buzon-card p.buzon-desc {
+  font-size:.88rem; color:var(--text-muted); line-height:1.7; margin-bottom:2rem;
+}
+.buzon-privacy {
+  display:flex; align-items:center; gap:.5rem;
+  font-size:.72rem; color:rgba(244,143,177,.5);
+  margin-bottom:1.5rem; letter-spacing:.05em;
+}
+.buzon-privacy svg { width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:1.5; flex-shrink:0; }
+.buzon-sent {
+  display:none; text-align:center; padding:2rem;
+}
+.buzon-sent svg { width:48px; height:48px; fill:none; stroke:var(--pink-nebula); stroke-width:1.5; margin-bottom:1rem; }
+.buzon-sent h4 { font-family:'Playfair Display',serif; font-size:1.2rem; color:var(--white-star); margin-bottom:.5rem; }
+.buzon-sent p { font-size:.85rem; color:var(--text-muted); }
+
+/* ============================
+   TESTIMONIALS
+   ============================ */
+#testimonios { padding:7rem 1.5rem; }
+.testi-grid {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.5rem; max-width:1000px; margin:0 auto;
+}
+.testi {
+  background:rgba(255,255,255,.03);
+  border:1px solid var(--border-violet);
+  border-radius:1.2rem; padding:2rem;
+}
+.testi-stars { display:flex; gap:3px; margin-bottom:1rem; }
+.testi-stars span {
+  width:10px; height:10px; border-radius:50%;
+  background:linear-gradient(135deg, var(--violet), var(--rose));
+}
+.testi-body {
+  font-family:'Cormorant Garamond',serif; font-style:italic;
+  font-size:1.05rem; color:rgba(243,238,255,.75);
+  line-height:1.85; margin-bottom:1.3rem;
+}
+.testi-author { font-size:.75rem; color:var(--rose-soft); letter-spacing:.1em; }
+
+/* ============================
+   CTA
+   ============================ */
+#contacto {
+  padding:8rem 1.5rem; text-align:center;
+  position:relative; overflow:hidden;
+}
+.cta-glow {
+  position:absolute; top:50%; left:50%;
+  transform:translate(-50%,-50%);
+  width:700px; height:700px; border-radius:50%;
+  background:radial-gradient(circle, rgba(123,47,190,.12) 0%, transparent 65%);
+  pointer-events:none; animation:glow 5s ease-in-out infinite;
+}
+@keyframes glow {
+  0%,100%{ transform:translate(-50%,-50%) scale(1); opacity:.7; }
+  50%{ transform:translate(-50%,-50%) scale(1.15); opacity:1; }
+}
+.cta-inner { position:relative; z-index:1; }
+.cta-h2 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2rem,5vw,4rem); color:var(--white-star);
+  margin-bottom:1rem; line-height:1.2;
+}
+.cta-h2 em { color:var(--pink-nebula); font-style:italic; }
+.cta-p {
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.15rem; color:var(--text-muted);
+  max-width:460px; margin:0 auto 2.5rem; line-height:1.8;
+}
+.cta-verse {
+  margin-top:2.5rem; font-family:'Cormorant Garamond',serif;
+  font-style:italic; font-size:.9rem; color:rgba(244,143,177,.5);
+}
+.cta-social {
+  display:flex; gap:1rem; justify-content:center; margin-top:2rem; flex-wrap:wrap;
+}
+.cta-social-btn {
+  display:flex; align-items:center; gap:.5rem;
+  padding:.7rem 1.5rem; border-radius:2rem;
+  text-decoration:none; font-size:.78rem; font-weight:500;
+  letter-spacing:.08em; transition:transform .3s, box-shadow .3s;
+}
+.cta-social-btn:hover { transform:translateY(-2px); }
+.cta-social-btn svg { width:18px; height:18px; fill:#fff; }
+.cta-wa-btn {
+  background:linear-gradient(135deg,#25D366,#128C7E);
+  color:#fff; box-shadow:0 4px 16px rgba(37,211,102,.3);
+}
+.cta-ig-btn {
+  background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
+  color:#fff; box-shadow:0 4px 16px rgba(220,39,67,.3);
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+footer {
+  background:#060010; padding:3rem 1.5rem;
+  border-top:1px solid rgba(123,47,190,.15); text-align:center;
+}
+.footer-logo {
+  font-family:'Playfair Display',serif; font-size:1.4rem;
+  color:var(--white-star); margin-bottom:.4rem;
+  display:flex; align-items:center; justify-content:center; gap:.7rem;
+}
+.footer-logo svg { filter: drop-shadow(0 0 8px rgba(194,24,91,.45)); }
+.footer-logo span { color:var(--pink-nebula); font-style:italic; }
+.footer-tag {
+  font-family:'Cormorant Garamond',serif; font-style:italic;
+  font-size:.88rem; color:var(--text-muted); margin-bottom:1.5rem;
+}
+.footer-links { display:flex; gap:1.5rem; justify-content:center; flex-wrap:wrap; }
+.footer-links a {
+  font-size:.7rem; letter-spacing:.15em; text-transform:uppercase;
+  color:rgba(243,238,255,.3); text-decoration:none; transition:color .3s;
+}
+.footer-links a:hover { color:var(--pink-nebula); }
+.footer-copy { margin-top:2rem; font-size:.68rem; color:rgba(243,238,255,.18); }
+
+/* ============================
+   ADMIN PANEL
+   ============================ */
+#admin-btn {
+  position:fixed; bottom:1.5rem; right:1.5rem; z-index:500;
+  background:linear-gradient(135deg, var(--galaxy-purple), var(--rose));
+  color:#fff; border:none; border-radius:2rem;
+  padding:.7rem 1.4rem; font-size:.75rem; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase;
+  cursor:pointer; box-shadow:0 4px 20px rgba(123,47,190,.4);
+  transition:transform .2s, box-shadow .2s;
+}
+#admin-btn:hover { transform:scale(1.05); box-shadow:0 8px 30px rgba(194,24,91,.5); }
+
+/* Login overlay */
+#login-overlay {
+  display:none; position:fixed; inset:0; z-index:600;
+  background:rgba(6,0,16,.95); backdrop-filter:blur(12px);
+  align-items:center; justify-content:center;
+}
+#login-overlay.open { display:flex; }
+.login-box {
+  background:#130828; border:1px solid var(--border-violet);
+  border-radius:1.5rem; padding:2.5rem; width:100%; max-width:360px;
+  box-shadow:0 0 60px rgba(123,47,190,.3);
+}
+.login-box h2 {
+  font-family:'Playfair Display',serif; font-size:1.5rem;
+  color:var(--white-star); margin-bottom:.4rem; text-align:center;
+}
+.login-box p { font-size:.8rem; color:var(--text-muted); text-align:center; margin-bottom:2rem; }
+.form-group { margin-bottom:1rem; }
+.form-group label { display:block; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--text-muted); margin-bottom:.4rem; }
+.form-group input, .form-group select, .form-group textarea {
+  width:100%; background:rgba(255,255,255,.05);
+  border:1px solid var(--border-violet); border-radius:.7rem;
+  padding:.7rem 1rem; color:var(--white-star); font-size:.9rem;
+  font-family:'Inter',sans-serif; outline:none;
+  transition:border-color .3s;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+  border-color:var(--rose-soft);
+}
+.form-group select option { background:#130828; color:var(--white-star); }
+.form-group textarea { resize:vertical; min-height:80px; }
+.login-err { font-size:.8rem; color:#f48; text-align:center; margin-top:.5rem; display:none; }
+.btn-login {
+  width:100%; background:linear-gradient(135deg, var(--violet), var(--rose));
+  color:#fff; border:none; border-radius:2rem;
+  padding:.85rem; font-size:.82rem; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase;
+  cursor:pointer; margin-top:1rem; transition:opacity .3s;
+}
+.btn-login:hover { opacity:.9; }
+.btn-cancel {
+  width:100%; background:none; border:1px solid var(--border-violet);
+  color:var(--text-muted); border-radius:2rem;
+  padding:.75rem; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase;
+  cursor:pointer; margin-top:.7rem; transition:border-color .3s, color .3s;
+}
+.btn-cancel:hover { border-color:var(--pink-nebula); color:var(--white-star); }
+
+/* Admin Panel */
+#admin-panel {
+  display:none; position:fixed; inset:0; z-index:600;
+  background:rgba(6,0,16,.97); backdrop-filter:blur(12px);
+  overflow-y:auto;
+}
+#admin-panel.open { display:block; }
+.admin-header {
+  background:#130828; border-bottom:1px solid var(--border-violet);
+  padding:1.2rem 2rem;
+  display:flex; align-items:center; justify-content:space-between;
+  position:sticky; top:0; z-index:10;
+}
+.admin-header h1 {
+  font-family:'Playfair Display',serif; font-size:1.2rem; color:var(--white-star);
+}
+.admin-header span { font-size:.75rem; color:var(--text-muted); }
+.admin-close {
+  background:none; border:1px solid var(--border-violet);
+  color:var(--text-muted); padding:.5rem 1.1rem; border-radius:1rem;
+  font-size:.75rem; cursor:pointer; transition:color .3s, border-color .3s;
+}
+.admin-close:hover { color:var(--white-star); border-color:var(--pink-nebula); }
+.admin-body { max-width:960px; margin:0 auto; padding:2.5rem 1.5rem; }
+.admin-section {
+  background:rgba(255,255,255,.03); border:1px solid var(--border-violet);
+  border-radius:1.2rem; padding:1.8rem; margin-bottom:1.5rem;
+}
+.admin-section h3 {
+  font-family:'Playfair Display',serif; font-size:1.1rem;
+  color:var(--pink-nebula); margin-bottom:1.2rem;
+  padding-bottom:.7rem; border-bottom:1px solid rgba(123,47,190,.15);
+}
+.admin-grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.img-upload-area {
+  border:2px dashed var(--border-violet); border-radius:.8rem;
+  padding:1.5rem; text-align:center; cursor:pointer;
+  transition:border-color .3s; position:relative;
+}
+.img-upload-area:hover { border-color:var(--rose-soft); }
+.img-upload-area input[type=file] {
+  position:absolute; inset:0; opacity:0; cursor:pointer;
+}
+.img-upload-area p { font-size:.8rem; color:var(--text-muted); }
+.img-preview {
+  width:100%; height:120px; object-fit:cover;
+  border-radius:.6rem; margin-top:.8rem; display:none;
+}
+.color-row { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; }
+.color-swatch { display:flex; align-items:center; gap:.5rem; }
+.color-swatch label { font-size:.75rem; color:var(--text-muted); }
+.color-swatch input[type=color] {
+  width:36px; height:36px; border:1px solid var(--border-violet);
+  border-radius:.4rem; cursor:pointer; background:none; padding:2px;
+}
+.btn-save {
+  background:linear-gradient(135deg, var(--violet), var(--rose));
+  color:#fff; border:none; border-radius:2rem;
+  padding:.75rem 2rem; font-size:.8rem; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase;
+  cursor:pointer; margin-top:1rem; transition:opacity .3s, transform .2s;
+}
+.btn-save:hover { opacity:.9; transform:scale(1.03); }
+.save-feedback {
+  display:inline-block; margin-left:1rem; font-size:.78rem;
+  color:var(--pink-nebula); opacity:0; transition:opacity .4s;
+}
+.save-feedback.show { opacity:1; }
+.admin-tabs { display:flex; gap:.5rem; margin-bottom:2rem; flex-wrap:wrap; }
+.tab-btn {
+  background:rgba(255,255,255,.04); border:1px solid var(--border-violet);
+  color:var(--text-muted); padding:.5rem 1.2rem; border-radius:1rem;
+  font-size:.75rem; letter-spacing:.1em; text-transform:uppercase;
+  cursor:pointer; transition:all .3s;
+}
+.tab-btn.active { background:linear-gradient(135deg,var(--violet),var(--rose)); border-color:transparent; color:#fff; }
+.tab-content { display:none; }
+.tab-content.active { display:block; }
+.testimonial-editor { margin-bottom:1rem; padding:1rem; border:1px solid rgba(123,47,190,.2); border-radius:.8rem; }
+.testimonial-editor h4 { font-size:.78rem; color:var(--rose-soft); margin-bottom:.7rem; letter-spacing:.1em; text-transform:uppercase; }
+
+/* Admin appointments list */
+.appointment-list { display:flex; flex-direction:column; gap:.8rem; }
+.appointment-item {
+  background:rgba(255,255,255,.02); border:1px solid rgba(123,47,190,.2);
+  border-radius:.8rem; padding:1rem 1.2rem;
+  display:grid; grid-template-columns:1fr auto; gap:.5rem; align-items:start;
+}
+.appt-main { font-size:.88rem; color:var(--white-star); margin-bottom:.2rem; }
+.appt-detail { font-size:.75rem; color:var(--text-muted); }
+.appt-badge {
+  font-size:.65rem; letter-spacing:.1em; text-transform:uppercase;
+  padding:.25rem .7rem; border-radius:1rem;
+  background:linear-gradient(135deg,var(--violet),var(--rose));
+  color:#fff; white-space:nowrap;
+}
+.appt-empty { text-align:center; padding:2rem; font-size:.88rem; color:var(--text-muted); font-style:italic; }
+
+/* Admin messages list */
+.message-list { display:flex; flex-direction:column; gap:.8rem; }
+.message-item {
+  background:rgba(255,255,255,.02); border:1px solid rgba(123,47,190,.2);
+  border-radius:.8rem; padding:1rem 1.2rem;
+}
+.msg-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:.5rem; }
+.msg-from { font-size:.85rem; color:var(--white-star); font-weight:500; }
+.msg-date { font-size:.7rem; color:var(--text-muted); }
+.msg-subject { font-size:.78rem; color:var(--rose-soft); margin-bottom:.4rem; letter-spacing:.05em; }
+.msg-body { font-size:.82rem; color:var(--text-muted); line-height:1.6; }
+.msg-empty { text-align:center; padding:2rem; font-size:.88rem; color:var(--text-muted); font-style:italic; }
+
+/* Profile editor */
+.profile-editor {
+  border:1px solid rgba(123,47,190,.2); border-radius:.8rem;
+  padding:1.2rem; margin-bottom:1rem;
+}
+.profile-editor h4 { font-size:.78rem; color:var(--rose-soft); margin-bottom:1rem; letter-spacing:.1em; text-transform:uppercase; }
+
+/* ============================
+   RESPONSIVE
+   ============================ */
+@media(max-width:900px){
+  .svc-layout { grid-template-columns:1fr; gap:3rem; }
+  .svc-visual { position:static; }
+  .admin-grid { grid-template-columns:1fr; }
+  .booking-wrap { grid-template-columns:1fr; }
+  .booking-summary { position:static; }
+}
+@media(max-width:680px){
+  nav { padding:1rem 1.2rem; }
+  .nav-links, .nav-cta { display:none; }
+  .hamburger { display:flex; }
+  .hero-h1 { font-size:clamp(2.8rem,12vw,5rem); }
+  #admin-btn { bottom:1rem; right:1rem; font-size:.7rem; padding:.6rem 1.1rem; }
+  /* sin reproductor visible */
+  #float-social { bottom:4.5rem; right:.8rem; }
+  .float-btn { width:44px; height:44px; }
+  .time-slots { grid-template-columns:repeat(2,1fr); }
+  .booking-select-psico { grid-template-columns:1fr; }
+}
+@media(prefers-reduced-motion:reduce){
+  *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- NEBULA CANVAS -->
+<canvas id="nebula-canvas"></canvas>
+
+<!-- Audio de fondo — invisible, se reproduce automáticamente -->
+<audio id="bg-music" loop style="display:none"></audio>
+
+<!-- FLOATING SOCIAL -->
+<div id="float-social">
+  <a id="float-wa-btn" href="#" target="_blank" class="float-btn float-wa" title="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.306A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.952 7.952 0 01-4.031-1.094l-.29-.173-2.955.775.789-2.882-.19-.296A7.957 7.957 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/matrimonios_divinos" target="_blank" class="float-btn float-ig" title="Instagram">
+    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+  </a>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose" aria-label="Cerrar menu">&#x2715;</button>
+  <a href="#hero" onclick="closeMobile()">Inicio</a>
+  <a href="#pilares" onclick="closeMobile()">Pilares</a>
+  <a href="#servicios" onclick="closeMobile()">Servicios</a>
+  <a href="#equipo" onclick="closeMobile()">Equipo</a>
+  <a href="#agendar" onclick="closeMobile()">Agendar Cita</a>
+  <a href="#testimonios" onclick="closeMobile()">Testimonios</a>
+  <a href="#buzon" onclick="closeMobile()">Escríbenos</a>
+  <a href="#contacto" onclick="closeMobile()">Contacto</a>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#hero" class="nav-logo">
+    <svg width="36" height="36" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="lgV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7B2FBE"/><stop offset="100%" stop-color="#C2185B"/></linearGradient>
+        <linearGradient id="lgR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F48FB1"/><stop offset="100%" stop-color="#E91E8C"/></linearGradient>
+        <filter id="lg"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <circle cx="29" cy="50" r="14" stroke="url(#lgV)" stroke-width="3.5" fill="none" filter="url(#lg)"/>
+      <circle cx="51" cy="50" r="14" stroke="url(#lgR)" stroke-width="3.5" fill="none" filter="url(#lg)"/>
+      <rect x="37.5" y="5" width="5" height="20" rx="2.5" fill="url(#lgV)" filter="url(#lg)"/>
+      <rect x="29" y="11" width="22" height="5" rx="2.5" fill="url(#lgV)" filter="url(#lg)"/>
+      <path d="M40 28 C35 22 26 24 25 28.5 C24 32 28 34 33 31.5 L40 28Z" fill="url(#lgR)" opacity=".95"/>
+      <path d="M40 28 C45 22 54 24 55 28.5 C56 32 52 34 47 31.5 L40 28Z" fill="url(#lgV)" opacity=".95"/>
+      <ellipse cx="40" cy="31" rx="4.5" ry="3.2" fill="url(#lgR)"/>
+      <path d="M36.5 33.5 L40 39 L43.5 33.5" fill="url(#lgV)" opacity=".85"/>
+      <path d="M40 60 C40 60 33 54.5 33 50.5 C33 47.8 34.8 46 37 46 C38.4 46 39.5 46.8 40 47.6 C40.5 46.8 41.6 46 43 46 C45.2 46 47 47.8 47 50.5 C47 54.5 40 60 40 60Z" fill="url(#lgR)" filter="url(#lg)"/>
+    </svg>
+    <div class="nav-logo-text">Matrimonios <span>Divinos</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#pilares">Pilares</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#equipo">Equipo</a></li>
+    <li><a href="#agendar">Citas</a></li>
+    <li><a href="#testimonios">Testimonios</a></li>
+    <li><a href="#buzon">Escríbenos</a></li>
+  </ul>
+  <a href="#agendar" class="nav-cta">Reservar Sesión</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Psicología de Pareja con Enfoque Cristiano</div>
+    <h1 class="hero-h1">
+      Matrimonios
+      <em>Divinos</em>
+    </h1>
+    <p class="hero-sub" id="txt-hero-sub">
+      Un espacio terapéutico donde la fe y la ciencia se unen para restaurar, fortalecer y transformar tu matrimonio.
+    </p>
+    <p class="hero-verse" id="txt-hero-verse">"Y el cordón de tres dobleces no se rompe pronto." — Eclesiastés 4:12</p>
+    <div class="hero-btns">
+      <a href="#agendar" class="btn-main">Agendar mi Cita</a>
+      <a href="#servicios" class="btn-outline">Conocer Servicios</a>
+    </div>
+    <div class="hero-img-wrap" id="hero-img-wrap">
+      <div class="hero-img-placeholder" id="hero-placeholder">Imagen principal del consultorio</div>
+      <img id="hero-img" src="" alt="Matrimonios Divinos" style="display:none;width:100%;height:420px;object-fit:cover;">
+      <div class="hero-overlay"></div>
+    </div>
+  </div>
+  <div class="scroll-hint">Descubrir</div>
+</section>
+
+<!-- PILARES -->
+<section id="pilares">
+  <div class="s-label">Los tres pilares</div>
+  <h2 class="s-title reveal">Una unión <em>íntegra</em></h2>
+  <div class="divider"></div>
+  <p class="s-intro reveal" id="txt-pilares-intro">
+    Todo matrimonio sano descansa sobre tres fundamentos. Los trabajamos juntos desde la fe y la psicología.
+  </p>
+  <div class="pillars-grid">
+    <div class="pillar reveal">
+      <div class="pillar-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-8-5.5-8-11a8 8 0 0116 0c0 5.5-8 11-8 11z"/></svg>
+      </div>
+      <div class="pillar-name" id="txt-p1-name">Comunión</div>
+      <p class="pillar-desc" id="txt-p1-desc">Reconstruimos la conexión honesta y la intimidad emocional a través de conversación guiada, escucha activa y empatía profunda entre los cónyuges.</p>
+    </div>
+    <div class="pillar reveal">
+      <div class="pillar-icon-wrap">
+        <svg viewBox="0 0 24 24"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+      </div>
+      <div class="pillar-name" id="txt-p2-name">Fe Compartida</div>
+      <p class="pillar-desc" id="txt-p2-desc">La espiritualidad como ancla del matrimonio. Integramos principios bíblicos en cada proceso terapéutico para fortalecer el vínculo sagrado de la unión.</p>
+    </div>
+    <div class="pillar reveal">
+      <div class="pillar-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12l2.5 2.5L16 9"/></svg>
+      </div>
+      <div class="pillar-name" id="txt-p3-name">Sanidad</div>
+      <p class="pillar-desc" id="txt-p3-desc">Heridas del pasado, traumas y patrones rotos. Los abordamos con técnicas clínicas probadas y con la gracia de Dios como recurso transformador permanente.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="svc-layout">
+    <div>
+      <div class="s-label">Servicios</div>
+      <h2 class="s-title reveal" style="text-align:left;">Lo que <em>ofrecemos</em></h2>
+      <div class="divider" style="margin-left:0;"></div>
+      <p class="svc-quote" id="txt-svc-verse">"El amor es sufrido, es benigno, el amor no tiene envidia..."</p>
+      <p class="svc-quote-ref">— 1 Corintios 13:4</p>
+      <ul class="svc-list">
+        <li class="svc-item reveal">
+          <div class="svc-dot"></div>
+          <div>
+            <div class="svc-name" id="txt-s1-name">Terapia de Pareja</div>
+            <div class="svc-detail" id="txt-s1-desc">Sesiones individuales para la pareja. Evaluación, objetivos claros, plan de transformación personalizado.</div>
+          </div>
+        </li>
+        <li class="svc-item reveal">
+          <div class="svc-dot"></div>
+          <div>
+            <div class="svc-name" id="txt-s2-name">Consejería Prematrimonial</div>
+            <div class="svc-detail" id="txt-s2-desc">Preparación espiritual y emocional para una unión sólida, construida sobre bases firmes desde el inicio.</div>
+          </div>
+        </li>
+        <li class="svc-item reveal">
+          <div class="svc-dot"></div>
+          <div>
+            <div class="svc-name" id="txt-s3-name">Crisis e Infidelidad</div>
+            <div class="svc-detail" id="txt-s3-desc">Intervención especializada en momentos de ruptura, traición y duelo relacional. Camino hacia la restauración.</div>
+          </div>
+        </li>
+        <li class="svc-item reveal">
+          <div class="svc-dot"></div>
+          <div>
+            <div class="svc-name" id="txt-s4-name">Retiro de Pareja</div>
+            <div class="svc-detail" id="txt-s4-desc">Proceso intensivo de renovación con dinámicas vivenciales, oración y psicoterapia en formato inmersivo.</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="svc-visual">
+      <div class="svc-img-placeholder" id="svc-placeholder">Imagen de los servicios</div>
+      <img id="svc-img" src="" alt="Servicios" style="display:none;width:100%;height:480px;object-fit:cover;">
+      <div class="svc-visual-overlay"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPO -->
+<section id="equipo">
+  <div class="s-label">Nuestro equipo</div>
+  <h2 class="s-title reveal">Los <em>psicólogos</em></h2>
+  <div class="divider"></div>
+  <p class="s-intro reveal">Profesionales certificados con corazón pastoral. Fe y ciencia al servicio de tu matrimonio.</p>
+  <div class="team-grid">
+    <div class="team-card reveal">
+      <div class="team-photo">
+        <div class="team-img-placeholder" id="erica-placeholder">Foto Erica Tatiana Guevara</div>
+        <img id="erica-img" src="" alt="Erica Tatiana Guevara" style="display:none;width:100%;height:300px;object-fit:cover;">
+        <div class="team-photo-overlay"></div>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Erica Tatiana Guevara</div>
+        <div class="team-role">Psicóloga Clínica — Especialista en Pareja</div>
+        <p class="team-bio" id="txt-erica-bio">Psicóloga con enfoque cristiano, especializada en terapia de pareja y restauración matrimonial. Cree profundamente que Dios tiene un propósito hermoso en cada unión.</p>
+      </div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-photo">
+        <div class="team-img-placeholder" id="alex-placeholder">Foto Alex Pardo</div>
+        <img id="alex-img" src="" alt="Alex Pardo" style="display:none;width:100%;height:300px;object-fit:cover;">
+        <div class="team-photo-overlay"></div>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Alex Pardo</div>
+        <div class="team-role">Psicólogo — Consejero Bíblico Certificado</div>
+        <p class="team-bio" id="txt-alex-bio">Consejero bíblico y psicólogo con amplia experiencia en crisis matrimoniales, comunicación y sanidad interior. Apasionado por ver matrimonios restaurados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDAR CITA -->
+<section id="agendar">
+  <div class="s-label">Reserva tu sesión</div>
+  <h2 class="s-title reveal">Agenda tu <em>cita</em></h2>
+  <div class="divider"></div>
+  <p class="s-intro reveal">Selecciona el psicólogo, el día y el horario que mejor se adapten a tu pareja.</p>
+
+  <div class="booking-wrap">
+    <!-- FORM -->
+    <div class="booking-form-card reveal">
+      <h3>1. Elige tu psicólogo</h3>
+      <div class="booking-select-psico">
+        <div class="psico-option selected" id="psico-erica" onclick="selectPsico('erica')">
+          <div class="psico-option-placeholder">E</div>
+          <div class="psico-option-name">Erica Tatiana</div>
+          <div class="psico-option-role">Esp. en Pareja</div>
+        </div>
+        <div class="psico-option" id="psico-alex" onclick="selectPsico('alex')">
+          <div class="psico-option-placeholder">A</div>
+          <div class="psico-option-name">Alex Pardo</div>
+          <div class="psico-option-role">Consejero Bíblico</div>
+        </div>
+      </div>
+
+      <h3 style="margin-bottom:.8rem;">2. Selecciona la fecha</h3>
+      <div class="cal-header">
+        <button class="cal-nav" onclick="prevMonth()">&#8249;</button>
+        <span id="cal-month-label"></span>
+        <button class="cal-nav" onclick="nextMonth()">&#8250;</button>
+      </div>
+      <div class="calendar-grid" id="cal-grid"></div>
+
+      <h3 style="margin:.8rem 0;">3. Elige un horario</h3>
+      <div class="time-slots" id="time-slots"></div>
+
+      <h3 style="margin:1.2rem 0 .8rem;">4. Tus datos</h3>
+      <div class="form-group">
+        <label>Nombre completo</label>
+        <input type="text" id="book-name" placeholder="Nombre de la pareja o persona">
+      </div>
+      <div class="form-group">
+        <label>Teléfono / WhatsApp</label>
+        <input type="tel" id="book-phone" placeholder="+57 300 000 0000">
+      </div>
+      <div class="form-group">
+        <label>Tipo de sesión</label>
+        <select id="book-type">
+          <option value="Terapia de Pareja">Terapia de Pareja</option>
+          <option value="Consejería Prematrimonial">Consejería Prematrimonial</option>
+          <option value="Crisis e Infidelidad">Crisis e Infidelidad</option>
+          <option value="Retiro de Pareja">Retiro de Pareja</option>
+          <option value="Primera Consulta (gratuita)">Primera Consulta (gratuita)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Mensaje o contexto breve (opcional)</label>
+        <textarea id="book-msg" rows="3" placeholder="¿Algo que quieras que sepamos antes de la sesión?"></textarea>
+      </div>
+      <button class="btn-book" onclick="confirmarCita()">Confirmar Cita</button>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="booking-summary reveal">
+      <h3>Resumen de tu cita</h3>
+      <div class="summary-row">
+        <span class="summary-icon">👤</span>
+        <div>
+          <div style="font-size:.72rem;color:var(--text-muted);margin-bottom:.15rem;">Psicólogo</div>
+          <div class="summary-val" id="sum-psico">Erica Tatiana Guevara</div>
+        </div>
+      </div>
+      <div class="summary-row">
+        <span class="summary-icon">📅</span>
+        <div>
+          <div style="font-size:.72rem;color:var(--text-muted);margin-bottom:.15rem;">Fecha</div>
+          <div class="summary-val" id="sum-date">No seleccionada</div>
+        </div>
+      </div>
+      <div class="summary-row">
+        <span class="summary-icon">🕐</span>
+        <div>
+          <div style="font-size:.72rem;color:var(--text-muted);margin-bottom:.15rem;">Hora</div>
+          <div class="summary-val" id="sum-time">No seleccionada</div>
+        </div>
+      </div>
+      <div class="summary-row">
+        <span class="summary-icon">💼</span>
+        <div>
+          <div style="font-size:.72rem;color:var(--text-muted);margin-bottom:.15rem;">Tipo</div>
+          <div class="summary-val" id="sum-type">Terapia de Pareja</div>
+        </div>
+      </div>
+      <div style="margin-top:1.5rem;padding:1rem;background:rgba(123,47,190,.08);border-radius:.8rem;border:1px solid rgba(123,47,190,.2);">
+        <p style="font-size:.78rem;color:var(--text-muted);line-height:1.7;">
+          Una vez confirmada tu cita, recibirás un mensaje de WhatsApp con la confirmación y los detalles de la sesión.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUZÓN PRIVADO -->
+<section id="buzon">
+  <div class="s-label">Confidencial</div>
+  <h2 class="s-title reveal">Cuéntanos <em>en privado</em></h2>
+  <div class="divider"></div>
+  <p class="s-intro reveal">¿Tienes algo que compartir que es difícil decir en voz alta? Escríbenos. Solo nuestro equipo lo verá.</p>
+  <div class="buzon-wrap">
+    <div class="buzon-card reveal" id="buzon-form-card">
+      <h3>Buzón de Mensajes Privados</h3>
+      <p class="buzon-desc">Tu mensaje es completamente confidencial. Solo los psicólogos del equipo tendrán acceso a él. Nunca será publicado ni compartido.</p>
+      <div class="buzon-privacy">
+        <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        Tus datos y mensaje son completamente privados y seguros.
+      </div>
+      <div class="form-group">
+        <label>Tu nombre (o permanece anónimo)</label>
+        <input type="text" id="buzon-nombre" placeholder="Nombre o 'Anónimo'">
+      </div>
+      <div class="form-group">
+        <label>Asunto</label>
+        <input type="text" id="buzon-asunto" placeholder="¿Sobre qué necesitas hablar?">
+      </div>
+      <div class="form-group">
+        <label>Tu mensaje</label>
+        <textarea id="buzon-texto" rows="6" placeholder="Cuéntanos lo que está pasando. Estamos aquí para escucharte sin juzgar."></textarea>
+      </div>
+      <div class="form-group">
+        <label>¿Con qué psicólogo deseas hablar? (opcional)</label>
+        <select id="buzon-psico">
+          <option value="Cualquiera del equipo">Cualquiera del equipo</option>
+          <option value="Erica Tatiana Guevara">Erica Tatiana Guevara</option>
+          <option value="Alex Pardo">Alex Pardo</option>
+        </select>
+      </div>
+      <button class="btn-save" onclick="enviarBuzon()">Enviar mensaje privado</button>
+    </div>
+    <div class="buzon-sent" id="buzon-enviado">
+      <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      <h4>Mensaje recibido</h4>
+      <p>Gracias por confiar en nosotros. Un miembro del equipo leerá tu mensaje en la mayor brevedad posible. Tu información permanece completamente privada.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonios">
+  <div class="s-label">Testimonios</div>
+  <h2 class="s-title reveal">Parejas que <em>renacieron</em></h2>
+  <div class="divider"></div>
+  <div class="testi-grid">
+    <div class="testi reveal">
+      <div class="testi-stars"><span></span><span></span><span></span><span></span><span></span></div>
+      <p class="testi-body" id="txt-t1">"Llegamos rotos, sin esperanza. El proceso nos devolvió no solo nuestra pareja, sino nuestra fe. Dios usó este espacio para sanar lo que nosotros no podíamos solos."</p>
+      <div class="testi-author" id="txt-t1-author">— María y Daniel, 8 años casados</div>
+    </div>
+    <div class="testi reveal">
+      <div class="testi-stars"><span></span><span></span><span></span><span></span><span></span></div>
+      <p class="testi-body" id="txt-t2">"La consejería prematrimonial nos dio herramientas reales. No fue solo teoría bíblica, fue psicología aplicada con amor y fe. Empezamos con bases muy firmes."</p>
+      <div class="testi-author" id="txt-t2-author">— Carolina y Andrés, recién casados</div>
+    </div>
+    <div class="testi reveal">
+      <div class="testi-stars"><span></span><span></span><span></span><span></span><span></span></div>
+      <p class="testi-body" id="txt-t3">"Después de la infidelidad, no creíamos posible continuar. El proceso fue duro y hermoso. Hoy somos una pareja más fuerte y transparente. Dios es fiel siempre."</p>
+      <div class="testi-author" id="txt-t3-author">— Anónimo, 12 años juntos</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO CTA -->
+<section id="contacto">
+  <div class="cta-glow"></div>
+  <div class="cta-inner reveal">
+    <h2 class="cta-h2">Tu historia de amor<br><em>aún no termina</em></h2>
+    <p class="cta-p" id="txt-cta">Da el primer paso. Una sesión puede cambiar el rumbo de tu matrimonio para siempre.</p>
+    <div class="hero-btns">
+      <a href="#agendar" class="btn-main">Agendar mi Cita</a>
+      <a href="#" class="btn-outline" id="link-wa">Escribir por WhatsApp</a>
+    </div>
+    <div class="cta-social">
+      <a href="#" id="link-wa-cta" class="cta-social-btn cta-wa-btn" target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.306A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.952 7.952 0 01-4.031-1.094l-.29-.173-2.955.775.789-2.882-.19-.296A7.957 7.957 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg>
+        WhatsApp
+      </a>
+      <a href="https://www.instagram.com/matrimonios_divinos" target="_blank" class="cta-social-btn cta-ig-btn">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        @matrimonios_divinos
+      </a>
+    </div>
+    <p class="cta-verse">"Lo que Dios juntó, que no lo separe el hombre." — Mateo 19:6</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <svg width="48" height="48" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="flV" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7B2FBE"/><stop offset="100%" stop-color="#C2185B"/></linearGradient>
+        <linearGradient id="flR" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F48FB1"/><stop offset="100%" stop-color="#E91E8C"/></linearGradient>
+        <filter id="fl"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <circle cx="29" cy="50" r="14" stroke="url(#flV)" stroke-width="3.5" fill="none" filter="url(#fl)"/>
+      <circle cx="51" cy="50" r="14" stroke="url(#flR)" stroke-width="3.5" fill="none" filter="url(#fl)"/>
+      <rect x="37.5" y="5" width="5" height="20" rx="2.5" fill="url(#flV)" filter="url(#fl)"/>
+      <rect x="29" y="11" width="22" height="5" rx="2.5" fill="url(#flV)" filter="url(#fl)"/>
+      <path d="M40 28 C35 22 26 24 25 28.5 C24 32 28 34 33 31.5 L40 28Z" fill="url(#flR)" opacity=".95"/>
+      <path d="M40 28 C45 22 54 24 55 28.5 C56 32 52 34 47 31.5 L40 28Z" fill="url(#flV)" opacity=".95"/>
+      <ellipse cx="40" cy="31" rx="4.5" ry="3.2" fill="url(#flR)"/>
+      <path d="M36.5 33.5 L40 39 L43.5 33.5" fill="url(#flV)" opacity=".85"/>
+      <path d="M40 60 C40 60 33 54.5 33 50.5 C33 47.8 34.8 46 37 46 C38.4 46 39.5 46.8 40 47.6 C40.5 46.8 41.6 46 43 46 C45.2 46 47 47.8 47 50.5 C47 54.5 40 60 40 60Z" fill="url(#flR)" filter="url(#fl)"/>
+    </svg>
+    <span style="color:var(--white-star)">Matrimonios <span>Divinos</span></span>
+  </div>
+  <div class="footer-tag">Psicología de Pareja con Enfoque Cristiano</div>
+  <div class="footer-links">
+    <a href="#pilares">Pilares</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#agendar">Agendar Cita</a>
+    <a href="#testimonios">Testimonios</a>
+    <a href="#buzon">Escríbenos</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+  <div class="footer-copy">&copy; 2025 Matrimonios Divinos. Todos los derechos reservados.</div>
+</footer>
+
+<!-- ADMIN BUTTON -->
+<button id="admin-btn" onclick="openLogin()">Panel Admin</button>
+
+<!-- TOAST CONFIRMACION CITA -->
+<div class="booking-confirm-toast" id="booking-toast">
+  <h4>✨ Cita Confirmada</h4>
+  <p id="toast-msg"></p>
+</div>
+
+<!-- LOGIN OVERLAY -->
+<div id="login-overlay">
+  <div class="login-box">
+    <h2>Acceso Administrador</h2>
+    <p>Solo el equipo de Matrimonios Divinos puede acceder</p>
+    <div class="form-group">
+      <label>Usuario</label>
+      <input type="text" id="login-user" placeholder="Tu nombre de usuario" autocomplete="off">
+    </div>
+    <div class="form-group">
+      <label>Contraseña</label>
+      <input type="password" id="login-pass" placeholder="Contraseña">
+    </div>
+    <p class="login-err" id="login-err">Usuario o contraseña incorrectos.</p>
+    <button class="btn-login" onclick="doLogin()">Ingresar</button>
+    <button class="btn-cancel" onclick="closeLogin()">Cancelar</button>
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="admin-panel">
+  <div class="admin-header">
+    <div>
+      <h1>Panel de Administración — Matrimonios Divinos</h1>
+      <span id="admin-greeting"></span>
+    </div>
+    <button class="admin-close" onclick="closeAdmin()">Cerrar panel</button>
+  </div>
+  <div class="admin-body">
+
+    <div class="admin-tabs">
+      <button class="tab-btn active" onclick="switchTab('textos')">Textos</button>
+      <button class="tab-btn" onclick="switchTab('imagenes')">Imágenes</button>
+      <button class="tab-btn" onclick="switchTab('colores')">Colores</button>
+      <button class="tab-btn" onclick="switchTab('contacto-tab')">Contacto & Redes</button>
+      <button class="tab-btn" onclick="switchTab('testimonios-tab')">Testimonios</button>
+      <button class="tab-btn" onclick="switchTab('citas-tab')">Citas Agendadas</button>
+      <button class="tab-btn" onclick="switchTab('mensajes-tab')">Mensajes Privados</button>
+      <button class="tab-btn" onclick="switchTab('perfiles-tab')">Perfiles del Equipo</button>
+      <button class="tab-btn" onclick="switchTab('musica-tab')">Música</button>
+    </div>
+
+    <!-- TAB: TEXTOS -->
+    <div class="tab-content active" id="tab-textos">
+      <div class="admin-section">
+        <h3>Hero Principal</h3>
+        <div class="form-group"><label>Descripción principal</label><textarea id="f-hero-sub" rows="3"></textarea></div>
+        <div class="form-group"><label>Versículo del Hero</label><input type="text" id="f-hero-verse"></div>
+      </div>
+      <div class="admin-section">
+        <h3>Pilares</h3>
+        <div class="admin-grid">
+          <div class="form-group"><label>Pilar 1 — Nombre</label><input type="text" id="f-p1-name"></div>
+          <div class="form-group"><label>Pilar 1 — Descripción</label><textarea id="f-p1-desc" rows="3"></textarea></div>
+          <div class="form-group"><label>Pilar 2 — Nombre</label><input type="text" id="f-p2-name"></div>
+          <div class="form-group"><label>Pilar 2 — Descripción</label><textarea id="f-p2-desc" rows="3"></textarea></div>
+          <div class="form-group"><label>Pilar 3 — Nombre</label><input type="text" id="f-p3-name"></div>
+          <div class="form-group"><label>Pilar 3 — Descripción</label><textarea id="f-p3-desc" rows="3"></textarea></div>
+        </div>
+      </div>
+      <div class="admin-section">
+        <h3>Servicios</h3>
+        <div class="admin-grid">
+          <div class="form-group"><label>Servicio 1 — Nombre</label><input type="text" id="f-s1-name"></div>
+          <div class="form-group"><label>Servicio 1 — Descripción</label><textarea id="f-s1-desc" rows="2"></textarea></div>
+          <div class="form-group"><label>Servicio 2 — Nombre</label><input type="text" id="f-s2-name"></div>
+          <div class="form-group"><label>Servicio 2 — Descripción</label><textarea id="f-s2-desc" rows="2"></textarea></div>
+          <div class="form-group"><label>Servicio 3 — Nombre</label><input type="text" id="f-s3-name"></div>
+          <div class="form-group"><label>Servicio 3 — Descripción</label><textarea id="f-s3-desc" rows="2"></textarea></div>
+          <div class="form-group"><label>Servicio 4 — Nombre</label><input type="text" id="f-s4-name"></div>
+          <div class="form-group"><label>Servicio 4 — Descripción</label><textarea id="f-s4-desc" rows="2"></textarea></div>
+        </div>
+      </div>
+      <button class="btn-save" onclick="saveTextos()">Guardar Textos</button>
+      <span class="save-feedback" id="fb-textos">✓ Guardado</span>
+    </div>
+
+    <!-- TAB: IMAGENES -->
+    <div class="tab-content" id="tab-imagenes">
+      <div class="admin-section">
+        <h3>Imágenes del Sitio</h3>
+        <div class="admin-grid">
+          <div>
+            <p style="font-size:.75rem;color:var(--text-muted);margin-bottom:.5rem;">Hero Principal</p>
+            <div class="img-upload-area">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prev-hero','hero-img','hero-placeholder')">
+              <p>Subir imagen hero</p>
+              <img class="img-preview" id="prev-hero">
+            </div>
+          </div>
+          <div>
+            <p style="font-size:.75rem;color:var(--text-muted);margin-bottom:.5rem;">Imagen Servicios</p>
+            <div class="img-upload-area">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prev-svc','svc-img','svc-placeholder')">
+              <p>Subir imagen servicios</p>
+              <img class="img-preview" id="prev-svc">
+            </div>
+          </div>
+          <div>
+            <p style="font-size:.75rem;color:var(--text-muted);margin-bottom:.5rem;">Foto Erica</p>
+            <div class="img-upload-area">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prev-erica','erica-img','erica-placeholder')">
+              <p>Subir foto Erica</p>
+              <img class="img-preview" id="prev-erica">
+            </div>
+          </div>
+          <div>
+            <p style="font-size:.75rem;color:var(--text-muted);margin-bottom:.5rem;">Foto Alex</p>
+            <div class="img-upload-area">
+              <input type="file" accept="image/*" onchange="previewImg(this,'prev-alex','alex-img','alex-placeholder')">
+              <p>Subir foto Alex</p>
+              <img class="img-preview" id="prev-alex">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB: COLORES -->
+    <div class="tab-content" id="tab-colores">
+      <div class="admin-section">
+        <h3>Paleta de Colores</h3>
+        <div class="color-row">
+          <div class="color-swatch"><label>Violeta</label><input type="color" value="#7B2FBE" onchange="applyColor('--violet',this.value)"></div>
+          <div class="color-swatch"><label>Rosa principal</label><input type="color" value="#C2185B" onchange="applyColor('--rose',this.value)"></div>
+          <div class="color-swatch"><label>Rosa suave</label><input type="color" value="#E91E8C" onchange="applyColor('--rose-soft',this.value)"></div>
+          <div class="color-swatch"><label>Pink nebula</label><input type="color" value="#F48FB1" onchange="applyColor('--pink-nebula',this.value)"></div>
+        </div>
+        <button class="btn-save" onclick="saveColors()" style="margin-top:1.5rem;">Aplicar Colores</button>
+        <span class="save-feedback" id="fb-colors">✓ Aplicado</span>
+      </div>
+    </div>
+
+    <!-- TAB: CONTACTO & REDES -->
+    <div class="tab-content" id="tab-contacto-tab">
+      <div class="admin-section">
+        <h3>Contacto y Redes Sociales</h3>
+        <div class="form-group"><label>Número WhatsApp (solo dígitos, con código de país)</label><input type="text" id="f-wa" placeholder="573001234567"></div>
+        <div class="form-group"><label>Email de contacto</label><input type="text" id="f-email" placeholder="hola@matrimoniosdivinos.com"></div>
+        <div class="form-group"><label>Usuario Instagram</label><input type="text" id="f-ig" placeholder="matrimonios_divinos"></div>
+        <p style="font-size:.75rem;color:var(--text-muted);margin-top:.5rem;">El botón flotante de WhatsApp e Instagram se actualizan automáticamente.</p>
+        <button class="btn-save" onclick="saveContacto()">Guardar Contacto</button>
+        <span class="save-feedback" id="fb-contacto">✓ Guardado</span>
+      </div>
+    </div>
+
+    <!-- TAB: TESTIMONIOS -->
+    <div class="tab-content" id="tab-testimonios-tab">
+      <div class="admin-section">
+        <h3>Editar Testimonios</h3>
+        <div class="testimonial-editor">
+          <h4>Testimonio 1</h4>
+          <div class="form-group"><label>Texto</label><textarea id="f-t1" rows="3"></textarea></div>
+          <div class="form-group"><label>Autor</label><input type="text" id="f-t1-author"></div>
+        </div>
+        <div class="testimonial-editor">
+          <h4>Testimonio 2</h4>
+          <div class="form-group"><label>Texto</label><textarea id="f-t2" rows="3"></textarea></div>
+          <div class="form-group"><label>Autor</label><input type="text" id="f-t2-author"></div>
+        </div>
+        <div class="testimonial-editor">
+          <h4>Testimonio 3</h4>
+          <div class="form-group"><label>Texto</label><textarea id="f-t3" rows="3"></textarea></div>
+          <div class="form-group"><label>Autor</label><input type="text" id="f-t3-author"></div>
+        </div>
+        <button class="btn-save" onclick="saveTestimonios()">Guardar Testimonios</button>
+        <span class="save-feedback" id="fb-testi">✓ Guardado</span>
+      </div>
+    </div>
+
+    <!-- TAB: CITAS AGENDADAS -->
+    <div class="tab-content" id="tab-citas-tab">
+      <div class="admin-section">
+        <h3>Citas Agendadas</h3>
+        <p style="font-size:.8rem;color:var(--text-muted);margin-bottom:1.2rem;">Todas las citas solicitadas por los clientes. Solo visible para administradores.</p>
+        <div id="admin-appointments-list" class="appointment-list">
+          <div class="appt-empty">No hay citas registradas todavía.</div>
+        </div>
+        <button class="btn-save" style="background:linear-gradient(135deg,#3a0060,#7a0030);margin-top:1rem;" onclick="limpiarCitas()">Limpiar todas las citas</button>
+        <span class="save-feedback" id="fb-citas">✓ Limpiado</span>
+      </div>
+    </div>
+
+    <!-- TAB: MENSAJES PRIVADOS -->
+    <div class="tab-content" id="tab-mensajes-tab">
+      <div class="admin-section">
+        <h3>Mensajes Privados del Buzón</h3>
+        <p style="font-size:.8rem;color:var(--text-muted);margin-bottom:1.2rem;">Mensajes confidenciales enviados por los clientes. Solo visible para administradores.</p>
+        <div id="admin-messages-list" class="message-list">
+          <div class="msg-empty">No hay mensajes todavía.</div>
+        </div>
+        <button class="btn-save" style="background:linear-gradient(135deg,#3a0060,#7a0030);margin-top:1rem;" onclick="limpiarMensajes()">Limpiar todos los mensajes</button>
+        <span class="save-feedback" id="fb-msgs">✓ Limpiado</span>
+      </div>
+    </div>
+
+    <!-- TAB: PERFILES -->
+    <div class="tab-content" id="tab-perfiles-tab">
+      <div class="admin-section">
+        <h3>Perfiles del Equipo</h3>
+        <div class="profile-editor">
+          <h4>Erica Tatiana Guevara</h4>
+          <div class="admin-grid">
+            <div class="form-group"><label>Nombre completo</label><input type="text" id="f-p-erica-name" value="Erica Tatiana Guevara"></div>
+            <div class="form-group"><label>Rol / Especialidad</label><input type="text" id="f-p-erica-role" value="Psicóloga Clínica — Especialista en Pareja"></div>
+          </div>
+          <div class="form-group"><label>Biografía</label><textarea id="f-erica-bio" rows="4"></textarea></div>
+          <div class="form-group"><label>Horarios disponibles (ej: Lun-Vie 8am-5pm)</label><input type="text" id="f-erica-horario" placeholder="Lunes a Viernes 8:00am - 5:00pm"></div>
+        </div>
+        <div class="profile-editor">
+          <h4>Alex Pardo</h4>
+          <div class="admin-grid">
+            <div class="form-group"><label>Nombre completo</label><input type="text" id="f-p-alex-name" value="Alex Pardo"></div>
+            <div class="form-group"><label>Rol / Especialidad</label><input type="text" id="f-p-alex-role" value="Psicólogo — Consejero Bíblico Certificado"></div>
+          </div>
+          <div class="form-group"><label>Biografía</label><textarea id="f-alex-bio" rows="4"></textarea></div>
+          <div class="form-group"><label>Horarios disponibles</label><input type="text" id="f-alex-horario" placeholder="Lunes a Sábado 9:00am - 6:00pm"></div>
+        </div>
+        <button class="btn-save" onclick="savePerfiles()">Guardar Perfiles</button>
+        <span class="save-feedback" id="fb-perfiles">✓ Guardado</span>
+      </div>
+    </div>
+
+    <!-- TAB: MÚSICA -->
+    <div class="tab-content" id="tab-musica-tab">
+      <div class="admin-section">
+        <h3>Música de Fondo</h3>
+        <p style="font-size:.85rem;color:var(--text-muted);margin-bottom:1.5rem;">Sube aquí el archivo de música que sonará de fondo en la página. El visitante podrá pausar o reproducir desde el botón en la esquina inferior izquierda.</p>
+        <div class="img-upload-area" style="border-radius:.8rem;padding:2rem;">
+          <input type="file" accept="audio/*" onchange="cargarMusica(this)" id="music-upload-input">
+          <p style="margin-bottom:.5rem;">🎵 Subir archivo de música (MP3, OGG, WAV)</p>
+          <p style="font-size:.72rem;opacity:.6;">Máx. recomendado: 10MB para buena carga</p>
+        </div>
+        <div id="music-loaded" style="display:none;margin-top:1rem;padding:1rem;background:rgba(123,47,190,.1);border-radius:.8rem;border:1px solid rgba(123,47,190,.3);">
+          <p style="font-size:.82rem;color:var(--pink-nebula);" id="music-filename">Archivo cargado</p>
+          <p style="font-size:.75rem;color:var(--text-muted);margin-top:.3rem;">La música está lista. Los visitantes verán el botón de reproducción en la esquina inferior izquierda.</p>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end admin-body -->
+</div><!-- end admin-panel -->
+
+<script>
+/* ── NEBULA CANVAS ── */
+(function(){
+  const c=document.getElementById('nebula-canvas');
+  const ctx=c.getContext('2d');
+  let W,H,stars=[],nebulas=[];
+  function resize(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;init();}
+  function init(){
+    stars=[];
+    for(let i=0;i<200;i++) stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.5+.3,a:Math.random(),s:Math.random()*.005+.002});
+    nebulas=[
+      {x:W*.2,y:H*.3,r:350,c:'rgba(123,47,190,'},
+      {x:W*.8,y:H*.6,r:280,c:'rgba(194,24,91,'},
+      {x:W*.5,y:H*.1,r:200,c:'rgba(100,30,180,'},
+    ];
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    nebulas.forEach(n=>{
+      const g=ctx.createRadialGradient(n.x,n.y,0,n.x,n.y,n.r);
+      g.addColorStop(0,n.c+'0.07)');g.addColorStop(1,n.c+'0)');
+      ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,Math.PI*2);
+      ctx.fillStyle=g;ctx.fill();
+    });
+    stars.forEach(s=>{
+      s.a+=s.s;if(s.a>1||s.a<0)s.s*=-1;
+      ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+      ctx.fillStyle=`rgba(243,238,255,${s.a*.8})`;ctx.fill();
+    });
+    requestAnimationFrame(draw);
+  }
+  window.addEventListener('resize',resize);
+  resize();draw();
+})();
+
+/* ── AUDIO AUTOMÁTICO ── */
+const bgMusic = document.getElementById('bg-music');
+bgMusic.volume = 0.5; // volumen inicial al 50%
+
+// Intenta reproducir tan pronto como sea posible
+function iniciarMusica() {
+  if (!bgMusic.src || bgMusic.src === window.location.href) return;
+  bgMusic.play().catch(() => {
+    // El navegador bloqueó el autoplay → esperamos el primer clic del usuario
+    const arrancar = () => {
+      bgMusic.play().catch(() => {});
+      document.removeEventListener('click', arrancar);
+      document.removeEventListener('touchstart', arrancar);
+      document.removeEventListener('keydown', arrancar);
+    };
+    document.addEventListener('click', arrancar, { once: true });
+    document.addEventListener('touchstart', arrancar, { once: true });
+    document.addEventListener('keydown', arrancar, { once: true });
+  });
+}
+
+function cargarMusica(input) {
+  const file = input.files[0];
+  if (!file) return;
+  const url = URL.createObjectURL(file);
+  bgMusic.src = url;
+  document.getElementById('music-filename').textContent = '🎵 ' + file.name;
+  document.getElementById('music-loaded').style.display = 'block';
+  iniciarMusica();
+}
+
+// Si ya tiene src al cargar (por si se embebe la canción directamente)
+window.addEventListener('load', iniciarMusica);
+
+/* ── MOBILE MENU ── */
+document.getElementById('hamburger').onclick=()=>document.getElementById('mobileMenu').classList.add('open');
+document.getElementById('mobileClose').onclick=closeMobile;
+function closeMobile(){document.getElementById('mobileMenu').classList.remove('open');}
+
+/* ── SCROLL REVEAL ── */
+const revEls=document.querySelectorAll('.reveal');
+const io=new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('vis'),i*70);io.unobserve(e.target);}});
+},{threshold:.1});
+revEls.forEach(el=>io.observe(el));
+
+/* ── ADMIN CREDENTIALS ── */
+const ADMINS={
+  'erica':   {pass:'erica2025', name:'Erica Tatiana Guevara'},
+  'alex':    {pass:'alex2025',  name:'Alex Pardo'},
+};
+let currentAdmin=null;
+
+function openLogin(){document.getElementById('login-overlay').classList.add('open');}
+function closeLogin(){
+  document.getElementById('login-overlay').classList.remove('open');
+  document.getElementById('login-err').style.display='none';
+}
+function doLogin(){
+  const u=document.getElementById('login-user').value.trim().toLowerCase();
+  const p=document.getElementById('login-pass').value;
+  if(ADMINS[u]&&ADMINS[u].pass===p){
+    currentAdmin=ADMINS[u].name;
+    closeLogin();
+    openAdmin();
+  } else {
+    document.getElementById('login-err').style.display='block';
+  }
+}
+document.getElementById('login-pass').addEventListener('keydown',e=>{if(e.key==='Enter')doLogin();});
+
+/* ── ADMIN PANEL ── */
+function openAdmin(){
+  document.getElementById('admin-panel').classList.add('open');
+  document.getElementById('admin-greeting').textContent='Bienvenido/a, '+currentAdmin+' · Sesión activa';
+  loadFields();
+  loadAppointments();
+  loadMessages();
+}
+function closeAdmin(){document.getElementById('admin-panel').classList.remove('open');}
+
+/* ── TABS ── */
+function switchTab(id){
+  const tabs=['textos','imagenes','colores','contacto-tab','testimonios-tab','citas-tab','mensajes-tab','perfiles-tab','musica-tab'];
+  document.querySelectorAll('.tab-btn').forEach((b,i)=>{b.classList.toggle('active',tabs[i]===id);});
+  document.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+}
+
+/* ── LOAD FIELDS ── */
+function loadFields(){
+  const g=id=>document.getElementById(id)?.textContent||'';
+  set('f-hero-sub',g('txt-hero-sub'));
+  set('f-hero-verse',g('txt-hero-verse'));
+  set('f-p1-name',g('txt-p1-name'));set('f-p1-desc',g('txt-p1-desc'));
+  set('f-p2-name',g('txt-p2-name'));set('f-p2-desc',g('txt-p2-desc'));
+  set('f-p3-name',g('txt-p3-name'));set('f-p3-desc',g('txt-p3-desc'));
+  set('f-s1-name',g('txt-s1-name'));set('f-s1-desc',g('txt-s1-desc'));
+  set('f-s2-name',g('txt-s2-name'));set('f-s2-desc',g('txt-s2-desc'));
+  set('f-s3-name',g('txt-s3-name'));set('f-s3-desc',g('txt-s3-desc'));
+  set('f-s4-name',g('txt-s4-name'));set('f-s4-desc',g('txt-s4-desc'));
+  set('f-erica-bio',g('txt-erica-bio'));
+  set('f-alex-bio',g('txt-alex-bio'));
+  set('f-t1',g('txt-t1'));set('f-t1-author',g('txt-t1-author'));
+  set('f-t2',g('txt-t2'));set('f-t2-author',g('txt-t2-author'));
+  set('f-t3',g('txt-t3'));set('f-t3-author',g('txt-t3-author'));
+  const wa=document.getElementById('link-wa')?.href||'';
+  set('f-wa',wa.replace('https://wa.me/',''));
+}
+function set(id,val){const el=document.getElementById(id);if(el)el.value=val;}
+
+/* ── SAVE TEXTOS ── */
+function saveTextos(){
+  const g=id=>document.getElementById(id)?.value||'';
+  upd('txt-hero-sub',g('f-hero-sub'));upd('txt-hero-verse',g('f-hero-verse'));
+  upd('txt-p1-name',g('f-p1-name'));upd('txt-p1-desc',g('f-p1-desc'));
+  upd('txt-p2-name',g('f-p2-name'));upd('txt-p2-desc',g('f-p2-desc'));
+  upd('txt-p3-name',g('f-p3-name'));upd('txt-p3-desc',g('f-p3-desc'));
+  upd('txt-s1-name',g('f-s1-name'));upd('txt-s1-desc',g('f-s1-desc'));
+  upd('txt-s2-name',g('f-s2-name'));upd('txt-s2-desc',g('f-s2-desc'));
+  upd('txt-s3-name',g('f-s3-name'));upd('txt-s3-desc',g('f-s3-desc'));
+  upd('txt-s4-name',g('f-s4-name'));upd('txt-s4-desc',g('f-s4-desc'));
+  upd('txt-erica-bio',g('f-erica-bio'));upd('txt-alex-bio',g('f-alex-bio'));
+  feedback('fb-textos');
+}
+function saveTestimonios(){
+  const g=id=>document.getElementById(id)?.value||'';
+  upd('txt-t1',g('f-t1'));upd('txt-t1-author',g('f-t1-author'));
+  upd('txt-t2',g('f-t2'));upd('txt-t2-author',g('f-t2-author'));
+  upd('txt-t3',g('f-t3'));upd('txt-t3-author',g('f-t3-author'));
+  feedback('fb-testi');
+}
+function saveContacto(){
+  const wa=document.getElementById('f-wa')?.value.replace(/\D/g,'')||'';
+  const ig=document.getElementById('f-ig')?.value.replace('@','')||'matrimonios_divinos';
+  const waUrl='https://wa.me/'+wa;
+  // Update all WA links
+  ['link-wa','float-wa-btn','link-wa-cta'].forEach(id=>{
+    const el=document.getElementById(id);if(el)el.href=waUrl;
+  });
+  // Update IG links
+  document.querySelectorAll('.float-ig, .cta-ig-btn').forEach(el=>{
+    el.href='https://www.instagram.com/'+ig;
+  });
+  feedback('fb-contacto');
+}
+function saveColors(){feedback('fb-colors');}
+function savePerfiles(){
+  const g=id=>document.getElementById(id)?.value||'';
+  upd('txt-erica-bio',g('f-erica-bio'));
+  upd('txt-alex-bio',g('f-alex-bio'));
+  feedback('fb-perfiles');
+}
+
+/* ── IMAGE UPLOAD ── */
+function previewImg(input,previewId,imgId,placeholderId){
+  const file=input.files[0];if(!file)return;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    const prev=document.getElementById(previewId);
+    const img=document.getElementById(imgId);
+    const ph=document.getElementById(placeholderId);
+    if(prev){prev.src=e.target.result;prev.style.display='block';}
+    if(img){img.src=e.target.result;img.style.display='block';}
+    if(ph)ph.style.display='none';
+  };
+  reader.readAsDataURL(file);
+}
+
+/* ── COLORS ── */
+function applyColor(varName,val){document.documentElement.style.setProperty(varName,val);}
+
+/* ── CALENDAR ── */
+let calYear, calMonth, selDate=null, selTime=null, selPsico='erica';
+const MONTHS=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const DAYS=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
+const HORARIOS=['8:00 AM','9:00 AM','10:00 AM','11:00 AM','2:00 PM','3:00 PM','4:00 PM','5:00 PM'];
+
+(function(){const now=new Date();calYear=now.getFullYear();calMonth=now.getMonth();renderCal();})();
+
+function renderCal(){
+  const label=document.getElementById('cal-month-label');
+  if(label)label.textContent=MONTHS[calMonth]+' '+calYear;
+  const grid=document.getElementById('cal-grid');
+  if(!grid)return;
+  grid.innerHTML='';
+  DAYS.forEach(d=>{
+    const el=document.createElement('div');
+    el.className='cal-day-name';el.textContent=d;grid.appendChild(el);
+  });
+  const first=new Date(calYear,calMonth,1).getDay();
+  const total=new Date(calYear,calMonth+1,0).getDate();
+  const today=new Date();
+  for(let i=0;i<first;i++){const el=document.createElement('div');el.className='cal-day empty';grid.appendChild(el);}
+  for(let d=1;d<=total;d++){
+    const el=document.createElement('div');el.className='cal-day';el.textContent=d;
+    const thisDate=new Date(calYear,calMonth,d);
+    if(thisDate<new Date(today.getFullYear(),today.getMonth(),today.getDate())){el.classList.add('past');}
+    else{
+      const ds=calYear+'-'+String(calMonth+1).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+      if(selDate===ds)el.classList.add('selected');
+      if(thisDate.toDateString()===today.toDateString())el.classList.add('today');
+      el.onclick=()=>selectDate(calYear,calMonth+1,d,el,thisDate);
+    }
+    grid.appendChild(el);
+  }
+  renderTimeSlots();
+}
+function prevMonth(){calMonth--;if(calMonth<0){calMonth=11;calYear--;}renderCal();}
+function nextMonth(){calMonth++;if(calMonth>11){calMonth=0;calYear++;}renderCal();}
+
+function selectDate(y,m,d,el,dateObj){
+  document.querySelectorAll('.cal-day.selected').forEach(x=>x.classList.remove('selected'));
+  el.classList.add('selected');
+  selDate=y+'-'+String(m).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+  selTime=null;
+  const dnames=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  document.getElementById('sum-date').textContent=dnames[dateObj.getDay()]+' '+d+' de '+MONTHS[m-1]+' '+y;
+  document.getElementById('sum-time').textContent='No seleccionada';
+  renderTimeSlots();
+}
+
+function renderTimeSlots(){
+  const cont=document.getElementById('time-slots');if(!cont)return;
+  cont.innerHTML='';
+  if(!selDate){
+    cont.innerHTML='<p style="font-size:.8rem;color:var(--text-muted);grid-column:1/-1;">Selecciona una fecha primero.</p>';return;
+  }
+  const appointments=getAppointments();
+  HORARIOS.forEach(h=>{
+    const el=document.createElement('div');el.className='time-slot';el.textContent=h;
+    const taken=appointments.some(a=>a.date===selDate&&a.time===h&&a.psico===selPsico);
+    if(taken){el.classList.add('taken');el.title='No disponible';}
+    else{
+      if(selTime===h)el.classList.add('selected');
+      el.onclick=()=>selectTime(h,el);
+    }
+    cont.appendChild(el);
+  });
+}
+
+function selectTime(h,el){
+  document.querySelectorAll('.time-slot.selected').forEach(x=>x.classList.remove('selected'));
+  el.classList.add('selected');
+  selTime=h;
+  document.getElementById('sum-time').textContent=h;
+}
+
+function selectPsico(p){
+  selPsico=p;
+  document.querySelectorAll('.psico-option').forEach(el=>el.classList.remove('selected'));
+  document.getElementById('psico-'+p).classList.add('selected');
+  const names={erica:'Erica Tatiana Guevara',alex:'Alex Pardo'};
+  document.getElementById('sum-psico').textContent=names[p];
+  selTime=null;
+  renderTimeSlots();
+}
+
+/* Listen to service type change */
+document.getElementById('book-type')?.addEventListener('change',function(){
+  document.getElementById('sum-type').textContent=this.value;
+});
+
+/* ── APPOINTMENTS ── */
+function getAppointments(){
+  try{return JSON.parse(sessionStorage.getItem('md_appointments')||'[]');}
+  catch{return [];}
+}
+function saveAppointments(arr){sessionStorage.setItem('md_appointments',JSON.stringify(arr));}
+
+function confirmarCita(){
+  const name=document.getElementById('book-name')?.value.trim();
+  const phone=document.getElementById('book-phone')?.value.trim();
+  const type=document.getElementById('book-type')?.value;
+  if(!selDate){alert('Por favor selecciona una fecha.');return;}
+  if(!selTime){alert('Por favor selecciona un horario.');return;}
+  if(!name){alert('Por favor ingresa tu nombre.');return;}
+  const pNames={erica:'Erica Tatiana Guevara',alex:'Alex Pardo'};
+  const appt={
+    id:Date.now(),
+    name,phone:phone||'No proporcionado',
+    psico:selPsico,psicoName:pNames[selPsico],
+    date:selDate,time:selTime,type,
+    msg:document.getElementById('book-msg')?.value.trim()||'',
+    created:new Date().toLocaleString('es-CO')
+  };
+  const arr=getAppointments();
+  arr.push(appt);
+  saveAppointments(arr);
+  // Show toast
+  const toast=document.getElementById('booking-toast');
+  document.getElementById('toast-msg').textContent=
+    `${name}, tu cita con ${pNames[selPsico]} el ${selDate} a las ${selTime} ha sido registrada. Pronto recibirás confirmación por WhatsApp.`;
+  toast.classList.add('show');
+  setTimeout(()=>toast.classList.remove('show'),6000);
+  // Reset
+  selDate=null;selTime=null;
+  document.getElementById('book-name').value='';
+  document.getElementById('book-phone').value='';
+  document.getElementById('book-msg').value='';
+  document.getElementById('sum-date').textContent='No seleccionada';
+  document.getElementById('sum-time').textContent='No seleccionada';
+  renderCal();
+}
+
+function loadAppointments(){
+  const list=document.getElementById('admin-appointments-list');
+  if(!list)return;
+  const arr=getAppointments();
+  if(!arr.length){list.innerHTML='<div class="appt-empty">No hay citas registradas todavía.</div>';return;}
+  list.innerHTML=arr.map(a=>`
+    <div class="appointment-item">
+      <div>
+        <div class="appt-main">👤 <strong>${a.name}</strong> — ${a.type}</div>
+        <div class="appt-detail">📅 ${a.date} · 🕐 ${a.time} · Con: ${a.psicoName}</div>
+        <div class="appt-detail">📱 ${a.phone} · Registrada: ${a.created}</div>
+        ${a.msg?`<div class="appt-detail" style="margin-top:.3rem;font-style:italic;opacity:.7;">"${a.msg}"</div>`:''}
+      </div>
+      <span class="appt-badge">${a.psico}</span>
+    </div>
+  `).join('');
+}
+function limpiarCitas(){
+  if(confirm('¿Seguro que deseas eliminar todas las citas?')){
+    sessionStorage.removeItem('md_appointments');
+    loadAppointments();feedback('fb-citas');
+  }
+}
+
+/* ── BUZON / MENSAJES PRIVADOS ── */
+function getMessages(){
+  try{return JSON.parse(sessionStorage.getItem('md_messages')||'[]');}
+  catch{return [];}
+}
+function saveMessages(arr){sessionStorage.setItem('md_messages',JSON.stringify(arr));}
+
+function enviarBuzon(){
+  const nombre=document.getElementById('buzon-nombre')?.value.trim()||'Anónimo';
+  const asunto=document.getElementById('buzon-asunto')?.value.trim();
+  const texto=document.getElementById('buzon-texto')?.value.trim();
+  const psico=document.getElementById('buzon-psico')?.value;
+  if(!asunto||!texto){alert('Por favor completa el asunto y el mensaje.');return;}
+  const msg={
+    id:Date.now(),nombre,asunto,texto,psico,
+    fecha:new Date().toLocaleString('es-CO')
+  };
+  const arr=getMessages();arr.push(msg);saveMessages(arr);
+  document.getElementById('buzon-form-card').style.display='none';
+  document.getElementById('buzon-enviado').style.display='block';
+}
+
+function loadMessages(){
+  const list=document.getElementById('admin-messages-list');
+  if(!list)return;
+  const arr=getMessages();
+  if(!arr.length){list.innerHTML='<div class="msg-empty">No hay mensajes todavía.</div>';return;}
+  list.innerHTML=arr.map(m=>`
+    <div class="message-item">
+      <div class="msg-header">
+        <span class="msg-from">✉️ ${m.nombre}</span>
+        <span class="msg-date">${m.fecha}</span>
+      </div>
+      <div class="msg-subject">Asunto: ${m.asunto}</div>
+      <div class="msg-body">${m.texto}</div>
+      ${m.psico?`<div style="font-size:.72rem;color:var(--rose-soft);margin-top:.4rem;">Para: ${m.psico}</div>`:''}
+    </div>
+  `).join('');
+}
+function limpiarMensajes(){
+  if(confirm('¿Seguro que deseas eliminar todos los mensajes privados?')){
+    sessionStorage.removeItem('md_messages');
+    loadMessages();feedback('fb-msgs');
+  }
+}
+
+/* ── HELPERS ── */
+function upd(id,val){const el=document.getElementById(id);if(el)el.textContent=val;}
+function feedback(id){
+  const el=document.getElementById(id);if(!el)return;
+  el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2500);
+}
+</script>
+</body>
+</html>
